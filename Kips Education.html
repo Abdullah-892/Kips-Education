@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hy Guyz, My name is Abdullah and I am a Profesional Web Developer and here the duplicate website of Kips Educational System. ">
+    <title>KIPS Educational System</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        .wrapper {
+            flex: 1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: whitesmoke;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 5vw;
+        }
+
+        .tab ul {
+            display: flex;
+            list-style: none;
+            gap: 75px;
+            justify-content: center;
+            padding-right: 48px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .tab li {
+            font-weight: 500;
+            position: relative;
+            cursor: pointer;
+            padding-bottom: 5px;
+            font-size: 15px;
+
+        }
+
+        .tab li::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            width: 0;
+            background-color: black;
+            transition: width 0.3s ease;
+
+        }
+
+        .tab li:hover::after {
+            width: 100%;
+        }
+
+        .kips-footer {
+            background-color: #bce1e9;
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        .Container-footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .Content-foot {
+            flex: 1;
+            min-width: 280px;
+            padding-left: 50px;
+            padding-top: 24px;
+        }
+
+        .Content-foot h3 {
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #0a3d62;
+        }
+
+        .paragraph {
+            color: #272727;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        .footer-links {
+            padding-right: 55px;
+            padding-top: 22px;
+        }
+
+        .footer-links h3 {
+
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #0a3d62;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+            font-weight: 600;
+        }
+
+        .footer-column {
+            padding-top: 20px;
+            padding-left: 58px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 280px;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: #0a3d62;
+        }
+
+        .footer-column p {
+            color: #272727;
+            line-height: 1.6;
+            font-size: 16px;
+            font-weight: 600;
+            word-wrap: break-word;
+        }
+
+
+        .footer-links li {
+            color: #272727;
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: #272727;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .Seprate-line {
+            display: flex;
+        }
+
+        .Seprate-line {
+            flex: 1;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .social-icons svg {
+            width: 28px;
+            height: 28px;
+            transition: transform 0.3s ease;
+        }
+
+        .social-icons svg:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <header>
+                <div class="logo">
+                    <a target="_blank" href="https://kips.edu.pk">
+                        <img src="https://kips.edu.pk/wp-content/uploads/2021/09/site-logo.svg" alt="KIPS Logo"></a>
+                        <nav>
+                    <div class="tab">
+                        <ul>
+                            <li>About US</li>
+                            <li>Our Projects</li>
+                            <li>What Makes Us KIPS </li>
+                            <li>Careers</li>
+                            <li>Patner with Us</li>
+                            <li>Contact Us</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </header>
+
+    </div>
+
+    <footer class="kips-footer">
+        <div class="Container-footer">
+            <div class="Content-foot">
+                <h3>Contact Us</h3>
+                <div class="paragraph">
+                    <p>info@kips.edu.pk</p>
+                    <p>(042) 111-547-775</p>
+                    <p>+92 345 0900376</p>
+                    <p>5/6, D-1 Khayaban-e-Firdousi,<br>Johar Town Lahore,<br>Pakistan</p>
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Projects</a></li>
+                    <li><a href="#">What Makes Us KIPS</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Partner with Us</a></li>
+                    <li><a href="#">Student Portal</a></li>
+                    <li><a href="#">Parent Portal</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <p>Connect with us through social media to <br> keep updated with important information.</p>
+
+                <div class="social-icons">
+                    <a href="#" target="_blank" aria-label="Facebook">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="60" height="60" rx="9" fill="#003366" />
+                            <path
+                                d="M34 18H30.75C29.4 18 28.5 19.35 28.5 20.7V23.25H33L32.25 27H28.5V42H24V27H21V23.25H24V20.25C24 17.1 26.85 14.25 30 14.25H34V18Z"
+                                fill="white" />
+                        </svg>
+
+                    </a>
+
+                    <a href="#" target="_blank" aria-label="Link din">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="6" fill="#003366" />
+                            <path fill="#fff"
+                                d="M12 16h3v12h-3V16zm1.5-6c-1 0-1.5.7-1.5 1.5s.6 1.5 1.5 1.5 1.5-.7 1.5-1.5S14.5 10 13.5 10zm4.5 6h3v1.7c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8V28h-3v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V28h-3V16z" />
+                        </svg>
+
+                    </a>
+
+
+                    <a href="#" target="_blank" aria-label="YouTube">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="6" fill="#003366" />
+                            <path fill="#fff"
+                                d="M26 20l-8 4.6V15.4L26 20zm-6-12c5.5 0 9.5.4 11.5 1s3.2 2.1 3.5 4.5c.5 2.8.5 7.1 0 9.9s-1.6 4-3.5 4.5-6 .9-11.5.9-9.5-.3-11.5-.9-3.2-2.1-3.5-4.5c-.5-2.8-.5-7.1 0-9.9s1.6-4 3.5-4.5S14.5 8 20 8z" />
+                        </svg>
+
+                    </a>
+
+                    <a href="#" target="_blank" aria-label="Instagram">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="6" fill="#003366" />
+                            <path fill="#fff"
+                                d="M20 13a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm7-11.9a1.6 1.6 0 1 1-3.2 0 1.6 1.6 0 0 1 3.2 0zm3.1 1.6c-.1-1.4-.3-2.4-.7-3.3a5.3 5.3 0 0 0-2.1-2.1c-.9-.4-1.9-.6-3.3-.7-1.5-.1-2-.1-5.9-.1s-4.4 0-5.9.1c-1.4.1-2.4.3-3.3.7a5.3 5.3 0 0 0-2.1 2.1c-.4.9-.6 1.9-.7 3.3-.1 1.5-.1 2-.1 5.9s0 4.4.1 5.9c.1 1.4.3 2.4.7 3.3a5.3 5.3 0 0 0 2.1 2.1c.9.4 1.9.6 3.3.7 1.5.1 2 .1 5.9.1s4.4 0 5.9-.1c1.4-.1 2.4-.3 3.3-.7a5.3 5.3 0 0 0 2.1-2.1c.4-.9.6-1.9.7-3.3.1-1.5.1-2 .1-5.9s0-4.4-.1-5.9z" />
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        </div>
+
+    </footer>
+</body>
+
+</html>
